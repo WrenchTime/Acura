@@ -413,7 +413,7 @@
   "signals": [
     {"id": "ACURA_KNOCK_B36", "path": "ECU",    "fmt": {"bix": 288, "len": 8,  "max": 255,      "unit": "scalar"     }, "name": "Knock-related byte 36",   "description": "Candidate. Rises and falls with the knock retard candidate on 22 2662 under load."},
     {"id": "ACURA_KNOCK_B38", "path": "ECU",    "fmt": {"bix": 304, "len": 8,  "max": 255,      "unit": "scalar"     }, "name": "Knock-related byte 38",   "description": "Candidate. Follows the knock retard candidate on 22 2662, with more load dependence than byte 36."},
-    {"id": "ACURA_ODO",       "path": "Trips",  "fmt": {"bix": 344, "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer",                "suggestedMetric": "odometer"},
+    {"id": "ACURA_ODO",       "path": "Trips",  "fmt": {"bix": 344, "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer"},
     {"id": "ACURA_RUNTM",     "path": "Clocks", "fmt": {"bix": 368, "len": 16, "max": 65535,    "unit": "seconds"    }, "name": "Time since engine start", "description": "How long it's been since the engine started."}
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "2661"}, "freq": 0.25,
